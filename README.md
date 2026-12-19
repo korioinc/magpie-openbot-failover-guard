@@ -1,0 +1,1 @@
+# magpie-openbot-failover-guard
